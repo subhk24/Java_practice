@@ -1,3 +1,4 @@
+import java.util.*;
 public class Recursion {
 
 ////FACTORIAL
@@ -54,18 +55,17 @@ public class Recursion {
 
 
 // //PRINT N NUMBERS
-// static void printNums(int n){
-//     if(n<0) return -1;
+// static int printNums(int n){
 //     if(n==0) return 0;
-//     return printNums(n-1);
+//     return n;
 // }
 
 //     public static void main(String[] args) {
 //         Scanner sc = new Scanner(System.in);
 //         System.out.print("Enter the range: ");
 //         int num = sc.nextInt();
-//         for(int i=0;i<n;i++){
-//         System.out.println(printNums(num));}
+//         for(int i=0;i<num;i++){
+//         System.out.println(printNums(i));}
 //     }
 
 
