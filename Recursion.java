@@ -54,18 +54,18 @@ public class Recursion {
 
 
 // //PRINT N NUMBERS
-// static int printNums(int n){
+// static void printNums(int n){
 //     if(n<0) return -1;
 //     if(n==0) return 0;
-//     System.out.println(n);
-//         return printNums(n-1);
+//     return printNums(n-1);
 // }
 
 //     public static void main(String[] args) {
 //         Scanner sc = new Scanner(System.in);
 //         System.out.print("Enter the range: ");
 //         int num = sc.nextInt();
-//         System.out.println(printNums(num));
+//         for(int i=0;i<n;i++){
+//         System.out.println(printNums(num));}
 //     }
 
 
@@ -178,21 +178,56 @@ public class Recursion {
 
 
 
+// //PERMUTATION OF STRING
+// public static void main(String[] args) {
+//     String str = "abc";
+//     for(int i=0;i<str.length();i++){
+//         for(int j=0;j<str.length();j++){
+//             for(int k=0;k<str.length();k++){
+//                 if(i!=j && j!=k && k!=i){
+//                     System.out.println(""+str.charAt(i)+str.charAt(j)+str.charAt(k)); 
+//                 }
+//             }
+//         }
+//     }
+// }
 
 
-//PERMUTATION OF STRING
-public static void main(String[] args) {
-    String str = "abc";
-    for(int i=0;i<str.length();i++){
-        for(int j=0;j<str.length();j++){
-            for(int k=0;k<str.length();k++){
-                if(i!=j && j!=k && k!=i){
-                    System.out.println(""+str.charAt(i)+str.charAt(j)+str.charAt(k)); 
-                }
-            }
-        }
-    }
-}
+
+// //SUBSEQUENCE ABC
+// static void subseq(String str, String ans){ 
+//     if(str.length()==0){
+//         System.out.println(ans);
+//          return ;
+//         }
+//     char ch = str.charAt(0);
+//     String rest = str.substring(1);
+//     subseq(rest, ans+ch); //include
+//     subseq(rest, ans); //exclude
+// }
+// public static void main(String[] args) {
+//     String str = "abc";
+//     subseq(str, "");
+// } 
+
+
+
+// // COINTOSS
+// static void coin(int n, String ans){
+//     if(n==0){
+//          System.out.println(ans);
+//          return;}
+//     coin(n-1, ans+'H');
+//     coin(n-1, ans+'T');
+// }
+// public static void main(String[] args) {
+//     coin(2 , ""); 
+// } 
+
+
+//BOARD PROBLEM
+
+
 
 
 
